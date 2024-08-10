@@ -11,19 +11,19 @@ always_sell_price = 100.0  # The price to sell (Export) regardless of remaining 
 
 ## Modify the script's decision processing.
 
-# Minimum house power usage to accept in the forecast (in Wh) in the event reported house_power is missing
+### Minimum house power usage to accept in the forecast (in Wh) in the event reported house_power is missing
 min_house_power = 2000.0  # This will be divided by the number of inverters below
 
-# Compounding discount to buy and sell forecast. For each additional future period, buy price increases by x% / sell decreases by x%.
+### Compounding discount to buy and sell forecast. For each additional future period, buy price increases by x% / sell decreases by x%.
 uncertainty_discount = 0.05  # 0.05 is 5% per hour. Larger values are more conservative.
 
 future_forecast_hours = 8.0  # Future forecast hours to consider. Forecasts beyond the battery's capacity are less useful.
 
 desired_daytime_battery_soc = 50.0  # noqa Desired daytime battery SOC
 
-# Facility, Inverter and Battery specifications
+## Facility, Inverter and Battery specifications
 
-## Local site specifics:
+### Local site specifics:
 
 num_inverters = 2  # Number of inverters at this facility
 solar_active_hours = 2.0  # How long after sunrise and before sunset until the solar array is active (in hours)
